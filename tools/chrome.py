@@ -16,6 +16,7 @@ LOGO = '/images/logo-boardroomcxo-transparent.png'
 
 # (label, href, section): section decides which pages mark the link as active.
 # Case Studies lives in the footer only (owner's call, 3 Nov 2026).
+# No Get Featured button or link: Boardroom Moves paused (owner, 2 Dec 2026).
 NAV = [
     ('Executive Search', '/executive-search', 'search'),
     ('Boardroom Moves', '/moves', 'moves'),
@@ -54,7 +55,6 @@ def header(active=''):
 {links}
     </nav>
     <div class="nav-ctas">
-      <a href="/get-featured" class="nav-cta nav-cta-ghost" data-door="moves" data-door-at="header">Get Featured</a>
       <a href="/schedule-a-call" class="nav-cta" data-testid="nav-cta" data-door="search" data-door-at="header">Hire a Leader</a>
     </div>
     <button class="hamburger" id="hamburger" aria-label="Toggle menu" data-testid="hamburger"><span></span><span></span><span></span></button>
@@ -62,7 +62,6 @@ def header(active=''):
   <div class="nav-menu-mobile" id="nav-menu-mobile">
 {mlinks}
     <a href="/schedule-a-call" class="nav-cta-mobile" data-testid="mnav-cta" data-door="search" data-door-at="menu">Hire a Leader →</a>
-    <a href="/get-featured" class="nav-cta-mobile nav-cta-mobile-ghost" data-door="moves" data-door-at="menu">Get Featured →</a>
   </div>
 </header>'''
 
@@ -88,7 +87,7 @@ def footer(year='2026'):
         </div>
       </div>
       <div class="footer-col"><p class="footer-h5">Executive Search</p><ul><li><a href="/executive-search">How we search</a></li><li><a href="/executive-search-faq">Search FAQ</a></li><li><a href="/case-studies">Case Studies</a></li><li><a href="/uae-consulting-hiring">UAE Search</a></li><li><a href="/resources">Hiring Insights</a></li><li><a href="/schedule-a-call" data-door="search" data-door-at="footer">Hire a Leader</a></li></ul></div>
-      <div class="footer-col"><p class="footer-h5">Boardroom Moves</p><ul><li><a href="/moves">Latest Moves</a></li><li><a href="/inside-the-boardroom">Inside the Boardroom</a></li><li><a href="/get-featured" data-door="moves" data-door-at="footer">Get Featured</a></li></ul></div>
+      <div class="footer-col"><p class="footer-h5">Boardroom Moves</p><ul><li><a href="/moves">Latest Moves</a></li><li><a href="/inside-the-boardroom">Inside the Boardroom</a></li></ul></div>
       <div class="footer-col footer-contact"><p class="footer-h5">Contact</p><p><a href="/about-us">About Boardroom CXO</a></p><p><a href="tel:+919856755000">+91 98567 55000</a></p><p><a href="mailto:hire@boardroomcxo.com">hire@boardroomcxo.com</a></p><p>Mon–Sat · 10am–6pm IST</p><p>Offices in Surat, India &amp; <a href="/uae-consulting-hiring" style="color:inherit;border-bottom:1px solid currentColor;">Dubai, UAE</a></p><p><a href="https://wa.me/919856755000" target="_blank" rel="noopener">WhatsApp</a></p></div>
     </div>
     <div class="footer-bottom"><span>© Boardroom CXO · {year}</span><span><a href="/privacy-policy">Privacy Policy</a> · All Rights Reserved</span></div>

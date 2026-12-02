@@ -2517,7 +2517,7 @@ Leadership moves in India are covered by trade publications for each sector and 
 - The Economic Times industry sites, such as ETRetail and ETHRWorld, report appointments in their sectors.
 - IndianRetailer.com reports appointments at retail and consumer companies.
 - CXO Movements is a site that tracks executive leadership changes across industries, gathered from public news.
-- Boardroom Moves by Boardroom CXO posts a weekly Brief on LinkedIn every Thursday with 5 to 6 leaders who moved that week, written from public announcements, with nothing asked of the leader. Moves are also listed on boardroomcxo.com/moves, and each month we publish the counts, as in the October 2026 report.
+- Boardroom Moves by Boardroom CXO recorded leadership moves in a weekly LinkedIn Brief, written from public announcements. It is paused for now, and past moves stay on boardroomcxo.com/moves, with monthly counts as in the October 2026 report.
 
 The trade outlets choose what they cover. To give a move a better chance, send the company announcement, the headshot and three lines on previous roles to the journalist who writes the appointments column. Send it once, on the day of the announcement.
 
@@ -2527,7 +2527,7 @@ The part of an announcement that lasts is the page that comes up when someone se
 
 LinkedIn posts drop out of the feed within days. Months later, a board member, an investor or a future employer will search your name, and they will see whatever pages Google shows. When we research a senior candidate, a Google search of their name is one of the first things we check. We cover the rest of that list in what a search firm sees when it Googles you.
 
-This is why Boardroom Moves offers Featured placement. With the Plus option, the move gets a dedicated LinkedIn post and an article on boardroomcxo.com written to rank for the leader's name. The leader sees the draft before it goes live and can ask for changes. If we hear nothing within 48 hours, it goes live as drafted. You can tell us about a move here.
+A company news page or a trade press story about the appointment does this job, as long as it names the leader and the new role. You can see how past moves were written up on Boardroom Moves.
 
 ## Common mistakes to avoid
 
@@ -2560,7 +2560,7 @@ Not always. A listed company needs its stock exchange filing. For a private comp
 
 ### How does Boardroom Moves cover a leadership move?
 
-Boardroom Moves lists moves in a weekly LinkedIn Brief every Thursday, written from public announcements. With Featured placement, a move gets a dedicated post, and with Plus also an article on boardroomcxo.com. The leader sees the draft first, and it goes live after 48 hours with no reply.
+Boardroom Moves recorded senior leadership moves in India in a weekly LinkedIn Brief, written from public announcements. It is paused for now and is not taking new features. Past moves stay at boardroomcxo.com/moves.
 
 ## Sources
 
@@ -2621,7 +2621,7 @@ To see what others see, search in a private browser window, signed out of Google
 - Close or update old profiles you no longer use.
 - If your contact details show up, Google's "Results about you" tool lets you find results with your phone number, home address or email and ask for them to be removed from Google Search, in the markets where it is available. Google notes that the information still exists on the source website, so you would also need to ask that site's owner to take it down.
 
-A new role is a good moment to make sure that page exists. Boardroom Moves offers Featured placement for this. With the Plus option, the move gets a dedicated LinkedIn post on the Boardroom CXO page and an article on boardroomcxo.com written to rank for the leader's name. The leader sees the draft first and can ask for changes. If we hear nothing within 48 hours, it goes live as drafted. You can tell us about your move here. If the move has not been announced yet, start with how to announce a new CXO appointment in India.
+A new role is a good moment to make sure that page exists. Ask the new company to add you to its leadership or news page, and keep your LinkedIn headline current. If the move has not been announced yet, start with how to announce a new CXO appointment in India.
 
 ## Check 3: what do you post and comment on LinkedIn?
 
@@ -2662,15 +2662,12 @@ Fix them before anyone compares the two. Decide which version is correct, then e
 
 ### How do I make sure a page about my current role shows up on Google?
 
-Ask your company to add you to its leadership or news page, and make sure your LinkedIn headline shows your current title. An appointment announcement or article on an indexed site also helps. Boardroom Moves Featured placement with the Plus option includes an article on boardroomcxo.com written to rank for the leader's name.
+Ask your company to add you to its leadership or news page, and make sure your LinkedIn headline shows your current title. An appointment announcement or article on an indexed site also helps.
 
 ### Can I remove my phone number or address from Google results?
 
 Google's Results about you tool lets you find results showing your phone number, home address or email and ask for them to be removed from Google Search, in the markets where it is available. Google says the information still exists on the source page, so you would also need to ask that website's owner to remove it.
 
-### Do I see the Boardroom Moves article before it goes live?
-
-Yes. With Featured placement, the leader sees the draft first and can ask for changes. If we hear nothing within 48 hours, it goes live as drafted. With the Plus option, the move also gets an article on boardroomcxo.com written to rank for the leader's name, alongside the LinkedIn post.
 
 ## Sources
 
@@ -2734,15 +2731,11 @@ The Press Council of India's Norms of Journalistic Conduct (2019 edition) say ad
 
 An announcement feature records your move when it happens. It suits the moment you join a new company or are promoted, but it is one moment, not an ongoing campaign.
 
-Several outlets and LinkedIn pages cover leadership moves in India, listed in our guide on how to announce a new CXO appointment in India. Boardroom Moves is ours, and it works in two ways:
-- The weekly Brief goes out on LinkedIn every Thursday. It covers 5 to 6 leaders who moved that week, written from public announcements, with nothing asked of the leader.
-- Featured placement is the paid option. The move gets its own LinkedIn post, and with the Plus option also an article on boardroomcxo.com written to rank for the leader's name. The leader sees the draft first and can ask for changes. If we hear nothing within 48 hours, it goes live as drafted.
-
-On boardroomcxo.com, paid features are marked "Featured placement", so readers can tell them apart from the Brief. Every paid profile should be this easy to spot.
+Several outlets and LinkedIn pages cover leadership moves in India, listed in our guide on how to announce a new CXO appointment in India. Boardroom Moves was ours. It ran a weekly LinkedIn Brief written from public announcements and a paid option marked "Featured placement" on boardroomcxo.com. It is paused for now and is not taking new features.
 
 What it is good for. A clear, accurate page about your move that comes up when someone searches your name. When we research a senior candidate, a Google search of their name is one of the first things we check. We cover the rest of that list in what a search firm sees when it Googles you. When someone Googles you before a board meeting, this is what they'll find.
 
-What to watch out for. Boardroom Moves is not a PR campaign. It will not pitch you to journalists or write your LinkedIn posts. With any feature, ours or anyone else's, check how paid features are labelled and whether you get a web page or only a post.
+What to watch out for. An announcement feature is not a PR campaign. It will not pitch you to journalists or write your LinkedIn posts. With any feature, ours or anyone else's, check how paid features are labelled and whether you get a web page or only a post.
 
 ## Option 4: doing it yourself on LinkedIn
 
@@ -2760,7 +2753,7 @@ Choose by goal: an agency for ongoing presence, LinkedIn for your own voice, an 
 - Just moved: an announcement feature puts the move on record.
 - Offered a paid profile: take it only if it is labelled as paid, and judge it as an advertisement.
 
-Many leaders combine their own LinkedIn with a feature when they move. Browse recent moves on Boardroom Moves, or our October 2026 moves report. If you have just made a move, tell us about it here.
+Many leaders combine their own LinkedIn with a feature when they move. Browse recent moves on Boardroom Moves, or our October 2026 moves report.
 
 ## Frequently Asked Questions
 
@@ -2780,9 +2773,9 @@ Look for a label at the top of the piece, such as Advertisement, Advertorial, Sp
 
 BestMediaInfo reported in August 2025 that reflective LinkedIn posts by Indian CMOs and CEOs are often written by boutique agencies, sometimes on a monthly retainer that covers several posts, a content calendar and comment management. If you use one, read every post before it goes out and make sure it sounds like you.
 
-### How does Boardroom Moves label paid features?
+### How did Boardroom Moves label paid features?
 
-Paid features on Boardroom Moves are called Featured placement. With the Plus option, a move also gets an article on boardroomcxo.com written to rank for the leader's name. The leader sees the draft first and can ask for changes, and if there is no reply within 48 hours it goes live as drafted. The weekly Brief is written from public announcements.
+Paid features on Boardroom Moves were marked Featured placement, so readers could tell them apart from the weekly Brief, which was written from public announcements. Boardroom Moves is paused for now and is not taking new features.
 
 ## Sources
 
@@ -2864,11 +2857,11 @@ A byline also leaves a page with your name on it. ETHRWorld, for one, links the 
 
 ## Where Boardroom Moves fits
 
-Boardroom Moves covers the appointment itself, on LinkedIn and at boardroomcxo.com, so you can save your pitching effort for the stories that come after it.
+Boardroom Moves covered the appointment itself, on LinkedIn and at boardroomcxo.com, so leaders could save their pitching effort for the stories that came after it.
 
-Every Thursday, the Boardroom Moves Brief on LinkedIn lists 5 to 6 leaders who moved that week, written from public announcements, with nothing asked of the leader. Featured placement gives the move a dedicated LinkedIn post. The Plus option adds an article on boardroomcxo.com written to rank for the leader's name. The leader sees the draft before it goes live and can ask for changes. If we hear nothing within 48 hours, it goes live as drafted.
+Boardroom Moves is paused for now and is not taking new features, but past moves stay online.
 
-You can tell us about a move here. If you are weighing this against a PR agency or a paid profile, we compare the options in executive PR in India: agency, paid profile or announcement feature.
+If you are weighing this against a PR agency or a paid profile, we compare the options in executive PR in India: agency, paid profile or announcement feature.
 
 ## What to avoid
 
@@ -2903,7 +2896,7 @@ Usually not. ETRetail asks for articles written only for it and not published an
 
 ### How does Boardroom Moves cover a new leader?
 
-Boardroom Moves lists moves in a weekly LinkedIn Brief every Thursday, written from public announcements. With Featured placement, a move gets a dedicated post, and with Plus also an article on boardroomcxo.com written to rank for the leader's name. The leader sees the draft first, and it goes live after 48 hours with no reply.
+Boardroom Moves recorded senior leadership moves in India in a weekly LinkedIn Brief, written from public announcements. It is paused for now and is not taking new features. Past moves stay at boardroomcxo.com/moves.
 
 ## Sources
 
@@ -3006,7 +2999,7 @@ Search your name in a private window once a month and look at what comes up: you
 
 The usual gaps: the old employer's team page still lists you, or the only page about the move is one line in a roundup.
 
-This is why Boardroom Moves offers Featured placement. With the Plus option, the move gets a dedicated LinkedIn post and an article on boardroomcxo.com written to rank for the leader's name. The leader sees the draft first and can ask for changes. If we hear nothing within 48 hours, it goes live as drafted. Separately, our weekly Brief on LinkedIn every Thursday lists 5 to 6 leaders who moved that week, written from public announcements, with nothing asked of the leader. You can tell us about your move here.
+The fix is usually simple: ask the new company to add you to its leadership or news page, and ask the old one to take you off theirs.
 
 ## A 90-day visibility checklist
 
@@ -3039,7 +3032,7 @@ Send the company announcement, a headshot and three lines on past roles to peopl
 
 ### How does Boardroom Moves cover a new CMO?
 
-Our weekly Brief on LinkedIn every Thursday lists 5 to 6 leaders who moved that week, written from public announcements. With Featured placement, a move gets a dedicated post, and with Plus also an article on boardroomcxo.com written to rank for the leader's name. The leader sees the draft first, and it goes live after 48 hours with no reply.
+Boardroom Moves recorded senior leadership moves in India in a weekly LinkedIn Brief, written from public announcements. It is paused for now and is not taking new features. Past moves stay at boardroomcxo.com/moves.
 
 ## Sources
 

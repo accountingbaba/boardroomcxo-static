@@ -210,18 +210,18 @@ ${footer(todayIst().slice(0, 4))}
 </html>`;
 }
 
-const ctaBlock = `<section class="mv-cta"><div><h2>Made a leadership move? Get a page like this one.</h2><p style="margin-top:12px;max-width:52ch;opacity:.85">Boardroom Moves Plus: a post on the Boardroom CXO LinkedIn page and an article like this on boardroomcxo.com. A LinkedIn feature on its own is also available, and the weekly Brief is free.</p></div><a href="/get-featured#plans" data-door="moves" data-door-at="moves-cta">See the plans</a></section>`;
+const ctaBlock = `<section class="mv-cta"><div><h2>Hiring a senior leader?</h2><p style="margin-top:12px;max-width:52ch;opacity:.85">Boardroom CXO runs executive search for CXO and senior leadership roles across India and the UAE. Brief us on the role and we come back with real market data.</p></div><a href="/schedule-a-call" data-door="search" data-door-at="moves-cta">Hire a Leader</a></section>`;
 
 // Hub FAQ, approved by Ketul 31 Oct 2026. The plain text goes into FAQPage schema; links are added only on the page.
 const HUB_FAQ = [
-  ['What is Boardroom Moves?', 'Boardroom Moves records senior leadership moves in India, across sectors. Each move is announced on the Boardroom CXO LinkedIn page and kept here, so anyone searching for the leader or the company can find it.'],
+  ['What is Boardroom Moves?', 'Boardroom Moves recorded senior leadership moves in India, across sectors. Each move was announced on the Boardroom CXO LinkedIn page and kept here, so anyone searching for the leader or the company can find it.'],
   ['Who runs it?', 'Boardroom CXO, an executive search firm for CXO and senior leadership roles across industries in India and the UAE.'],
-  ['How do I get featured?', 'We look for new leadership appointments on LinkedIn and write to the leader directly. You can also tell us about a move on the Get Featured page.'],
-  ['What is the weekly Brief?', 'A short roundup of 5 to 6 leaders who moved that week, posted on LinkedIn every Thursday and listed here. It is written from public LinkedIn announcements, and nothing is asked of the leader.'],
-  ['Does a featured leader see the write-up before it goes live?', 'Yes. We send the draft first and ask one question: is there anything to highlight or leave out? If we hear nothing within 48 hours, it goes live as drafted.'],
-  ['What does "Featured placement" mean?', 'It marks a feature the leader or their company arranged with us. The weekly Brief is not paid for.'],
+  ['Is Boardroom Moves taking new features?', 'Not at the moment. Boardroom Moves is paused, and every past move stays on this page.'],
+  ['What was the weekly Brief?', 'A short roundup of 5 to 6 leaders who moved that week, posted on LinkedIn on Thursdays and listed here. It was written from public LinkedIn announcements, and nothing was asked of the leader.'],
+  ['Did featured leaders see the write-up before it went live?', 'Yes. We sent the draft first and asked if there was anything to highlight or leave out. If we heard nothing within 48 hours, it went live as drafted.'],
+  ['What does "Featured placement" mean?', 'It marks a feature the leader or their company arranged with us. The weekly Brief was not paid for.'],
   ['Can a feature be corrected or removed?', 'Yes. Write to hire@boardroomcxo.com with the page link and what needs to change.']];
-const faqLinks = a => esc(a).replace('the Get Featured page', '<a href="/get-featured">the Get Featured page</a>').replace('hire@boardroomcxo.com', '<a href="mailto:hire@boardroomcxo.com">hire@boardroomcxo.com</a>');
+const faqLinks = a => esc(a).replace('hire@boardroomcxo.com', '<a href="mailto:hire@boardroomcxo.com">hire@boardroomcxo.com</a>');
 const faqBlock = `<section class="mv-faq"><h2>Questions about Boardroom Moves</h2>${HUB_FAQ.map(([q, a]) => `<div><h3>${esc(q)}</h3><p>${faqLinks(a)}</p></div>`).join('')}</section>`;
 
 const HUB_CARDS = 12;
@@ -246,12 +246,12 @@ export async function renderHub(env, request) {
     `<li><strong>${esc(n.name)}</strong><span>${esc(n.role_title)} at ${esc(n.company)}</span></li>`).join('')}</ul></section>`).join('');
   const storyBlock = stories.length ? `<section class="mv-sec"><h2>Also from Boardroom CXO: Inside the Boardroom stories</h2><ul class="mv-stories">${stories.map(st =>
     `<li><a href="${esc(st.url)}"><time datetime="${esc(st.date)}">${niceDate(st.date + 'T12:00:00Z')}</time><strong>${esc(st.title)}</strong></a></li>`).join('')}</ul><a class="mv-more" href="/inside-the-boardroom">All stories →</a></section>` : '';
-  const getBlock = `<aside class="mv-get"><span class="mv-k">Get Featured</span><h2>Moved into a new leadership role?</h2>
-<p>We announce it on the Boardroom CXO LinkedIn page. With Plus, you also get a page here that shows up when people search your name.</p>
-<a href="/get-featured" data-door="moves" data-door-at="moves-hub">See the plans</a></aside>`;
+  const getBlock = `<aside class="mv-get"><span class="mv-k">Boardroom Moves is paused</span><h2>Hiring a senior leader?</h2>
+<p>Boardroom Moves is not taking new features for now, and every past move stays here. If you are hiring a CXO or senior leader, talk to us.</p>
+<a href="/schedule-a-call" data-door="search" data-door-at="moves-hub">Talk to us</a></aside>`;
   const body = `<div class="mv-wrap">
 <section class="mv-hero"><p class="mv-crumb"><a href="/">Home</a> / Boardroom Moves</p><h1>Boardroom Moves: senior leadership moves in India</h1>
-<p class="lead">Boardroom Moves is Boardroom CXO's record of senior leadership appointments in India: who moved, into which role, at which company, and when. Each move is announced on the Boardroom CXO LinkedIn page and kept here, and the Brief rounds up the week's moves every Thursday. Featured leaders see their write-up before it goes live.</p></section>
+<p class="lead">Boardroom Moves is Boardroom CXO's record of senior leadership appointments in India: who moved, into which role, at which company, and when. Each move was announced on the Boardroom CXO LinkedIn page and kept here, and the Brief rounded up the week's moves on Thursdays. Boardroom Moves is paused for now, so no new features are being added.</p></section>
 ${moves.length ? `<section class="mv-sec" id="latest"><h2>Latest moves</h2><div class="mv-grid">${moves.slice(0, HUB_CARDS).map((m, i) => card(m, i < 2)).join('')}</div></section>` : '<p class="mv-empty">The first Boardroom Moves features appear here soon.</p>'}
 ${moves.length > HUB_CARDS ? `<section class="mv-week" id="earlier"><h2>Earlier moves</h2><ul>${moves.slice(HUB_CARDS).map(m =>
     `<li><strong><a href="/moves/${esc(m.slug)}">${esc(m.name)}</a></strong><span>${esc(m.role_title)} at ${esc(m.company)} · ${niceDate(m.live_at)}</span></li>`).join('')}</ul></section>` : ''}

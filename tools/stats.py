@@ -386,7 +386,6 @@ def build(rows):
     <h3>Hiring a CXO or senior leader?</h3>
     <p>Brief us on the role and we come back with real market data, who is movable and what the role actually costs, before you commit a budget.</p>
     <a href="/schedule-a-call" class="btn" style="background:var(--bg);color:var(--ink);border-color:var(--bg);" data-door="search" data-door-at="stats-inline">Hire a Leader</a>
-    <a href="/get-featured" class="link-under" style="display:block;margin-top:16px;" data-door="moves" data-door-at="stats-inline">Made a leadership move? Get featured →</a>
   </div>
 </article>
 

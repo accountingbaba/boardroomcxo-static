@@ -124,10 +124,10 @@ def page(items):
   <div class="container itb-feature">
     <div>
       <span class="sec-head-index">Boardroom Moves</span>
-      <h2 class="h2">Moved into a new leadership role?</h2>
-      <p class="lead">We announce senior moves on the Boardroom CXO LinkedIn page and keep them on this site, where they show up when someone searches your name.</p>
+      <h2 class="h2">Who moved where in India's boardrooms</h2>
+      <p class="lead">Boardroom Moves recorded senior leadership moves in India from public announcements. It is paused for now, and every past move stays on this site.</p>
     </div>
-    <a href="/get-featured" class="btn" data-door="moves" data-door-at="inside-the-boardroom">Get Featured</a>
+    <a href="/moves" class="btn">See Boardroom Moves</a>
   </div>
 </section>
 
@@ -185,7 +185,7 @@ def home(items):
     pics = ''.join(f'<img src="{e(face(m))}" alt="" width="48" height="48">' for m in [m for m in moves if m['image']][:5])
     faces = (f'          <a href="/moves" class="hp-faces" tabindex="-1" aria-hidden="true">{pics}</a>\n'
              f'          <span class="hp-copy"><a href="/moves"><strong>{len(moves)} leaders featured on Boardroom Moves</strong></a>'
-             f'<a href="/get-featured" data-door="moves" data-door-at="hero-faces">Moved into a new role? Get featured →</a></span>')
+             '</span>')
     band = '\n'.join(f'''      <article class="blog-item">
         <div class="blog-img-wrap"><img width="1200" height="900" src="{e(st['image'])}" alt="{e(st['title'])}" loading="lazy" style="filter:none;" /></div>
         <div class="blog-meta">
