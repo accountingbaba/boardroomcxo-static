@@ -42,13 +42,7 @@ export async function onRequest(context) {
     return notFound(context, url);
   }
 
-  // /moves/ and /moves/<slug>/ answer the same page as without the slash: send them to one address.
-  if (path.startsWith('/moves/') && path.endsWith('/')) {
-    url.pathname = path.slice(0, -1);
-    return Response.redirect(url.toString(), 301);
-  }
-
-  // Pages built by Functions (the /moves pages, sitemap-moves.xml) do not get the _headers file's headers.
+  // Pages built by Functions do not get the _headers file's headers.
   const res = await context.next();
   if (SECURITY.every(([k]) => res.headers.has(k))) return res;
   const out = new Response(res.body, res);

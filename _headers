@@ -14,10 +14,6 @@
 /script.js
   Cache-Control: public, max-age=86400
 
-# Old Boardroom Moves plan images (Moves paused 2 Dec 2026): keep out of search
-/images/moves-plans/*
-  X-Robots-Tag: noindex
-
 # Self-hosted fonts: file names never change (rename to update), so cache for a year
 /fonts/*
   Cache-Control: public, max-age=31536000, immutable

@@ -278,27 +278,10 @@ const SALARY_DATA = [
   });
 })();
 
-// The two doors: count clicks on the Executive Search and Boardroom Moves buttons (GA4 event door_click)
+// Count clicks on tagged buttons such as Hire a Leader (GA4 event door_click)
 document.addEventListener('click', (e) => {
   const a = e.target.closest && e.target.closest('[data-door]');
   if (!a || !window.gtag) return;
   gtag('event', 'door_click', { door: a.dataset.door, placement: a.dataset.doorAt || '', page: location.pathname });
 });
 
-// Homepage ticker: the latest Boardroom Moves. The page ships the archive copy written by tools/stories.py;
-// /moves/latest.json puts anything published on the Moves desk since at the front.
-(function () {
-  const track = document.querySelector('[data-ticker]');
-  if (!track || !window.fetch) return;
-  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const item = (m, dup) => `<a href="${esc(m.url)}"${dup ? ' tabindex="-1"' : ''}><strong>${esc(m.name)}</strong>${esc(String(m.role_title).split(',')[0])}<span class="ht-co">, ${esc(m.company)}</span></a>`;
-  fetch('/moves/latest.json').then(r => r.ok ? r.json() : null).then(d => {
-    const have = [...track.querySelectorAll(':scope > a')].map(a => a.getAttribute('href'));
-    const fresh = ((d && d.moves) || []).filter(m => !have.includes(m.url));
-    if (!fresh.length) return;
-    const old = [...track.querySelectorAll(':scope > a')].map(a => a.outerHTML);
-    const rows = fresh.map(m => item(m)).concat(old).slice(0, 10);
-    const dups = fresh.map(m => item(m, true)).concat(old.map(h => h.replace('<a ', '<a tabindex="-1" '))).slice(0, 10);
-    track.innerHTML = rows.join('') + `<span class="ht-dup" aria-hidden="true">${dups.join('')}</span>`;
-  }).catch(() => {});
-})();

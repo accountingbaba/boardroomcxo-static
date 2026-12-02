@@ -5,8 +5,8 @@ Run from the repo root after publishing a new story (and listing it on resources
 
     python tools/stories.py
 
-It writes data/stories.json (read by /moves/latest.json and the /moves page), inside-the-boardroom.html
-(the full list, newest first), on index.html the Boardroom Moves ticker, faces row and band, and on each
+It writes data/stories.json, inside-the-boardroom.html
+(the full list, newest first), on index.html the Inside the Boardroom band, and on each
 hiring page the newest stories whose byline links to it, at the top of its Field Notes list.
 """
 import html
@@ -81,15 +81,14 @@ def page(items):
         'url': f'{SITE}/inside-the-boardroom', 'isPartOf': {'@type': 'WebSite', '@id': SITE + '/#website', 'name': 'Boardroom CXO', 'url': SITE + '/'},
         'breadcrumb': {'@type': 'BreadcrumbList', 'itemListElement': [
             {'@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': SITE + '/'},
-            {'@type': 'ListItem', 'position': 2, 'name': 'Boardroom Moves', 'item': SITE + '/moves'},
-            {'@type': 'ListItem', 'position': 3, 'name': 'Inside the Boardroom', 'item': SITE + '/inside-the-boardroom'}]},
+            {'@type': 'ListItem', 'position': 2, 'name': 'Inside the Boardroom', 'item': SITE + '/inside-the-boardroom'}]},
         'mainEntity': {'@type': 'ItemList', 'itemListElement': [
             {'@type': 'ListItem', 'position': i + 1, 'url': SITE + st['url'], 'name': st['title']} for i, st in enumerate(items)]},
     }
     head = re.sub(r'\s*<script type="application/ld\+json">.*?</script>', '', head, flags=re.S)
     head += '  <script type="application/ld+json">\n' + json.dumps(ld, ensure_ascii=False, indent=2) + '\n  </script>\n'
     body_start = tpl.index('<body')
-    hdr = header('moves')
+    hdr = header('ib')
     foot_start = tpl.index('<section class="cta-block"')
     tail = tpl[foot_start:]
     cards = '\n'.join(card(st) for st in items)
@@ -98,11 +97,11 @@ def page(items):
   <div class="container">
     <div class="inner-hero-grid">
       <div>
-        <div class="inner-hero-crumb"><a href="/">Home</a> / <a href="/moves">Boardroom Moves</a> / Inside the Boardroom</div>
+        <div class="inner-hero-crumb"><a href="/">Home</a> / Inside the Boardroom</div>
         <h1>Inside the<br><em>Boardroom.</em></h1>
       </div>
       <div class="inner-hero-side">
-        <p class="lead">Stories of Indian business leaders: the hard call they made, what it cost, and the lesson for anyone running a business. New stories are added regularly. Part of Boardroom Moves.</p>
+        <p class="lead">Stories of Indian business leaders: the hard call they made, what it cost, and the lesson for anyone running a business. New stories are added regularly.</p>
         <div class="inner-hero-facts">
           <div class="inner-hero-fact"><span class="inner-hero-fact-num">{len(items)}</span><span class="inner-hero-fact-label">Stories published</span></div>
           <div class="inner-hero-fact"><span class="inner-hero-fact-num">New</span><span class="inner-hero-fact-label">Stories added regularly</span></div>
@@ -120,72 +119,13 @@ def page(items):
   </div>
 </section>
 
-<section class="section section-alt">
-  <div class="container itb-feature">
-    <div>
-      <span class="sec-head-index">Boardroom Moves</span>
-      <h2 class="h2">Who moved where in India's boardrooms</h2>
-      <p class="lead">Boardroom Moves recorded senior leadership moves in India from public announcements. It is paused for now, and every past move stays on this site.</p>
-    </div>
-    <a href="/moves" class="btn">See Boardroom Moves</a>
-  </div>
-</section>
-
 '''
     return head + tpl[head_end:body_start] + tpl[body_start:tpl.index('<header')] + hdr + '\n' + main + tail
 
 
-def ticker_item(href, name, role, company, dup=False):
-    e = html.escape
-    tab = ' tabindex="-1"' if dup else ''
-    return (f'      <a href="{e(href)}"{tab}><strong>{e(name)}</strong>'
-            f'{e(role.split(",")[0])}<span class="ht-co">, {e(company)}</span></a>')
-
-
-def face(m):
-    """A small round crop of the move's LinkedIn image, made once with Pillow (the full image if Pillow is missing)."""
-    import os
-    out = f"images/moves-archive/faces/{m['slug']}.webp"
-    if not os.path.exists(out):
-        try:
-            from PIL import Image
-            im = Image.open(m['image'].lstrip('/'))
-            w, h = im.size
-            # The face sits a little above the middle of these images.
-            im.crop((int(w * .28), int(h * .17), int(w * .72), int(h * .61))).convert('RGB').resize((96, 96), Image.LANCZOS).save(out, 'WEBP', quality=82)
-        except (ImportError, OSError):
-            return m['image']
-    return '/' + out
-
-
-def mv_card(m):
-    """One move as a card: face, month, name, role and company, linking to its Moves page."""
-    e = html.escape
-    img = f'<img src="{e(face(m))}" alt="" width="56" height="56" loading="lazy">' if m['image'] else ''
-    return (f'      <a href="/moves/{e(m["slug"])}" class="mv-card">{img}<span class="mv-body">'
-            f'<span class="mv-tag">New role · {month(m["date"])}</span><strong>{e(m["name"])}</strong>'
-            f'<span class="mv-role">{e(m["role_title"])}</span><span class="mv-co">{e(m["company"])}</span></span></a>')
-
-
 def home(items):
-    """The homepage ticker, faces row, move cards and band (and the move cards on executive-search.html), as plain HTML so they show without JavaScript.
-    script.js adds moves published on the Moves desk since, from /moves/latest.json."""
-    import os
+    """The Inside the Boardroom band on the homepage, as plain HTML so it shows without JavaScript."""
     e = html.escape
-    try:
-        moves = json.load(open('data/moves-archive.json', encoding='utf-8'))
-    except FileNotFoundError:
-        moves = []
-    moves = sorted(moves, key=lambda m: m['date'], reverse=True)
-    latest = moves[:8]
-    os.makedirs('images/moves-archive/faces', exist_ok=True)
-    ticker = '\n'.join(ticker_item('/moves/' + m['slug'], m['name'], m['role_title'], m['company']) for m in latest)
-    ticker += '\n      <span class="ht-dup" aria-hidden="true">\n' + '\n'.join(
-        ticker_item('/moves/' + m['slug'], m['name'], m['role_title'], m['company'], dup=True) for m in latest) + '\n      </span>'
-    pics = ''.join(f'<img src="{e(face(m))}" alt="" width="48" height="48">' for m in [m for m in moves if m['image']][:5])
-    faces = (f'          <a href="/moves" class="hp-faces" tabindex="-1" aria-hidden="true">{pics}</a>\n'
-             f'          <span class="hp-copy"><a href="/moves"><strong>{len(moves)} leaders featured on Boardroom Moves</strong></a>'
-             '</span>')
     band = '\n'.join(f'''      <article class="blog-item">
         <div class="blog-img-wrap"><img width="1200" height="900" src="{e(st['image'])}" alt="{e(st['title'])}" loading="lazy" style="filter:none;" /></div>
         <div class="blog-meta">
@@ -199,20 +139,10 @@ def home(items):
     raw = open('index.html', encoding='utf-8', newline='').read()
     nl = '\r\n' if '\r\n' in raw else '\n'
     s = raw.replace('\r\n', '\n')
-    cards = '\n'.join(mv_card(m) for m in latest[:6])
-    for name, body in (('ticker', ticker), ('faces', faces), ('moves', cards), ('stories', band)):
-        s, n = re.subn(rf'<!-- {name}:start -->.*?<!-- {name}:end -->',
-                       lambda m: f'<!-- {name}:start -->\n{body}\n<!-- {name}:end -->', s, flags=re.S)
-        assert n == 1, name
+    s, n = re.subn(r'<!-- stories:start -->.*?<!-- stories:end -->',
+                   lambda m: f'<!-- stories:start -->\n{band}\n<!-- stories:end -->', s, flags=re.S)
+    assert n == 1, 'stories'
     open('index.html', 'w', encoding='utf-8', newline='').write(s.replace('\n', nl))
-    # Executive Search shows the same move cards, as proof of reach across industries.
-    raw = open('executive-search.html', encoding='utf-8', newline='').read()
-    nl = '\r\n' if '\r\n' in raw else '\n'
-    s, n = re.subn(r'<!-- es-moves:start -->.*?<!-- es-moves:end -->',
-                   lambda _: '<!-- es-moves:start -->\n' + cards + '\n<!-- es-moves:end -->',
-                   raw.replace('\r\n', '\n'), flags=re.S)
-    assert n == 1, 'es-moves'
-    open('executive-search.html', 'w', encoding='utf-8', newline='').write(s.replace('\n', nl))
 
 
 HIRING_PAGES = ['marketing-leadership-hiring', 'sales-leadership-hiring', 'finance-leadership-hiring', 'hr-leadership-hiring']

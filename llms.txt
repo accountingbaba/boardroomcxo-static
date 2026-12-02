@@ -1,6 +1,6 @@
 # Boardroom CXO
 
-> Executive search firm for CXO and senior leadership roles across industries in India and the UAE. Places CEOs, CFOs, CMOs, CHROs and sales leaders, headhunted from competitor companies and benchmarked on real pay data, not sourced from job-board databases. Also publishes Boardroom Moves, a record of senior leadership moves in India, and Inside the Boardroom, stories of Indian business leaders, with new stories added regularly.
+> Executive search firm for CXO and senior leadership roles across industries in India and the UAE. Places CEOs, CFOs, CMOs, CHROs and sales leaders, headhunted from competitor companies and benchmarked on real pay data, not sourced from job-board databases.
 
 Boardroom CXO has offices in Surat, India, and Dubai, UAE, and serves clients across India and the UAE. It works across industries, with searches today in five sectors: financial services, manufacturing, technology, consumer and D2C, and retail and jewellery. The firm's differentiators: direct headhunting of passive candidates who are not job-hunting, mapping what a role pays across the category and city before the budget is set, and verifying actual take-home pay (bank credit) rather than reported CTC, a known gap at legacy retail and jewellery brands.
 
@@ -12,16 +12,7 @@ Boardroom CXO has offices in Surat, India, and Dubai, UAE, and serves clients ac
 - [Case Studies](https://boardroomcxo.com/case-studies): real placement outcomes, including CMO, CFO, sales and operations leadership hires
 - [Resources](https://boardroomcxo.com/resources): field articles on executive hiring, compensation and leadership
 - [Schedule a Call](https://boardroomcxo.com/schedule-a-call): contact and booking
-- [Privacy Policy](https://boardroomcxo.com/privacy-policy): how Boardroom CXO and Boardroom Moves handle personal data
-
-## Boardroom Moves
-
-Boardroom Moves is Boardroom CXO's record of senior leadership appointments in India: who moved, into which role, at which company, and when. It is separate from Inside the Boardroom, which is a series of long-form leadership profiles.
-
-- [Boardroom Moves](https://boardroomcxo.com/moves): senior leadership appointments in India across sectors, announced on the Boardroom CXO LinkedIn page and recorded here, with a page for each leader (new role, company, previous role, date). Boardroom Moves is paused since December 2026 and is not taking new features; every past move stays online.
-- [Monthly report, October 2026](https://boardroomcxo.com/moves/report/2026-10): the senior leadership moves tracked that month, by function and sector, with a CSV download
-- [Leadership hiring and moves in India 2026: statistics](https://boardroomcxo.com/leadership-moves-india-statistics-2026): 79 senior leadership moves Boardroom Moves announced from December 2025 to October 2026, counted by function, chief-level title, sector, month and promotion vs outside hire, with a CSV of every move. Covers the moves Boardroom CXO tracked, not all of India
-- [Move pages sitemap](https://boardroomcxo.com/sitemap-moves.xml): machine-readable list of every move page
+- [Privacy Policy](https://boardroomcxo.com/privacy-policy): how Boardroom CXO handles personal data
 
 ## Executive Search FAQ
 

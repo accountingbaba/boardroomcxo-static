@@ -46,12 +46,18 @@
 /feed/ / 301
 /feed/* / 301
 
-# Boardroom Moves: addresses people and AI tools guess
-/boardroom-moves /moves 301
-/boardroom-moves/ /moves 301
-/leadership-moves /moves 301
-/moves.html /moves 301
-
-# Boardroom Moves paused (2 Dec 2026): the old plans page goes to the paused page
-/moves-plans /get-featured 301
-/moves-plans.html /get-featured 301
+# Boardroom Moves removed from the site (owner, 2 Dec 2026): every old Moves address goes to the homepage
+/moves / 301
+/moves/* / 301
+/moves.html / 301
+/boardroom-moves / 301
+/boardroom-moves/ / 301
+/leadership-moves / 301
+/get-featured / 301
+/get-featured.html / 301
+/moves-plans / 301
+/moves-plans.html / 301
+/leadership-moves-india-statistics-2026 / 301
+/leadership-moves-india-statistics-2026.html / 301
+/leadership-moves-india-statistics-2026.csv / 301
+/sitemap-moves.xml / 301
